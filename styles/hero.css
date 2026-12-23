@@ -1,0 +1,23 @@
+.site-header{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px var(--gutter);background:linear-gradient(#111512b8,transparent);transition:background .3s}
+.site-header.scrolled{background:#111512ef;backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}
+.wordmark{font:600 clamp(20px,2.2vw,32px)/1 var(--serif);white-space:nowrap;letter-spacing:-.04em}
+.site-header nav{display:flex;gap:clamp(12px,2.3vw,38px);align-items:center}
+.site-header nav a,.hero-role,.scroll-cue,.hero-index{font:600 11px/1.5 var(--mono);letter-spacing:.13em;text-transform:uppercase}
+.site-header nav a{color:#e3e2d7;transition:color .2s}
+.site-header nav a:hover,.site-header nav a[aria-current]{color:var(--gold)}
+.progress{position:absolute;bottom:0;left:0;width:100%;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left}
+.menu{display:none}
+.hero{height:100svh;min-height:530px;position:relative;overflow:hidden;isolation:isolate;display:grid;place-items:center;text-align:center;background:#20251e}
+.hero-image,.hero-overlay{position:absolute;inset:0;z-index:-1}
+.hero-image{background:url("../assets/speaking.webp") center 39%/cover no-repeat;transform:scale(1.03)}
+.hero-overlay{background:linear-gradient(180deg,#0a0e0bc9 0%,#11181150 34%,#10141070 62%,#101510f5 100%),linear-gradient(90deg,#10151065,transparent 70%)}
+.hero-content{padding:70px var(--gutter) 100px;text-shadow:0 3px 28px #0009}
+.hero-content .eyebrow{color:#eee0c4}
+.hero h1{font:400 clamp(58px,10.8vw,170px)/.98 var(--serif);letter-spacing:-.07em;margin:16px 0 20px}
+.hero h1 i{color:#f2d1a1}
+.hero-role{font-size:clamp(10px,1.2vw,17px);letter-spacing:.22em;color:#fff5e4}
+.scroll-cue{position:absolute;bottom:7%;left:50%;transform:translateX(-50%);color:var(--gold);font-size:clamp(12px,1.6vw,22px);letter-spacing:.23em;white-space:nowrap}
+.scroll-cue span{display:block;margin:8px auto 0;font-size:20px}
+.hero-index{position:absolute;bottom:7%;right:var(--gutter);color:#e0d7c5}
+@media(max-width:850px){.menu{display:block;border:1px solid #ffffff55;background:#11151288;padding:6px 12px;border-radius:3px}.site-header nav{display:none;position:absolute;top:100%;left:0;right:0;background:#111512fa;padding:18px var(--gutter);flex-direction:column;align-items:stretch;gap:0}.site-header nav.open{display:flex}.site-header nav a{padding:10px}.hero-index{display:none}.hero-image{background-position:70% center}}
+@media(max-width:480px){.hero h1{font-size:clamp(50px,13vw,70px)}.hero-role{letter-spacing:.12em}.scroll-cue{letter-spacing:.15em}}

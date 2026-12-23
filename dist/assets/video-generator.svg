@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Concept illustration of an AI video generation workflow">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#14202d"/><stop offset=".5" stop-color="#263354"/><stop offset="1" stop-color="#49365d"/></linearGradient>
+ <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#435578"/><stop offset="1" stop-color="#202d49"/></linearGradient>
+ <linearGradient id="screen" x2="1" y2="1"><stop stop-color="#8376db"/><stop offset=".5" stop-color="#536fbc"/><stop offset="1" stop-color="#52b8c6"/></linearGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#aec1f3" stroke-opacity=".12"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<path fill="url(#bg)" d="M0 0h800v450H0z"/><path fill="url(#grid)" d="M0 0h800v450H0z"/>
+<g fill="none" stroke="#a2b5f5" opacity=".24"><circle cx="402" cy="225" r="160"/><circle cx="402" cy="225" r="188" stroke-dasharray="3 8"/></g>
+<path d="M133 237h520" stroke="#9aa7ff" stroke-width="8" filter="url(#glow)"/>
+<g transform="translate(64 138) rotate(-7 102 78)">
+ <rect x="5" y="9" width="205" height="157" rx="13" fill="#131c33"/>
+ <rect width="205" height="157" rx="13" fill="url(#panel)" stroke="#8ca5dc" stroke-width="2"/>
+ <path d="M0 32h205" stroke="#9db1e6"/><g fill="#a8c5ff"><circle cx="16" cy="16" r="4"/><circle cx="29" cy="16" r="4"/><circle cx="42" cy="16" r="4"/></g>
+ <rect x="17" y="49" width="70" height="80" rx="5" fill="url(#screen)"/>
+ <path d="M100 55h83m-83 17h65m-65 17h80m-80 17h47" stroke="#b5c8ed" stroke-width="4" stroke-linecap="round"/>
+</g>
+<g transform="translate(322 128)">
+ <path d="M79 0l68 39v78l-68 39-68-39V39Z" fill="#3d477a" stroke="#9baaff" stroke-width="2"/>
+ <path d="M11 39l68 40 68-40M79 79v77" fill="none" stroke="#a7b3ff" stroke-width="2"/>
+ <path d="M79 17l49 28-49 28-49-28z" fill="#8883db" stroke="#c9c5ff"/>
+ <path d="M51 43l28-16 28 16-28 16z" fill="#b8b4ff"/>
+ <g stroke="#b5c3ff" stroke-width="2" fill="none"><path d="M28 66l35 20v36m-35-38l21 12v20m81-50l-35 20v36m35-38l-21 12v20"/></g>
+</g>
+<g transform="translate(542 112) rotate(7 96 93)">
+ <rect x="5" y="9" width="196" height="187" rx="16" fill="#151b33"/>
+ <rect width="196" height="187" rx="16" fill="url(#panel)" stroke="#a9b8f6" stroke-width="2"/>
+ <rect x="13" y="13" width="170" height="129" rx="8" fill="url(#screen)"/>
+ <path d="M13 119l44-47 29 25 36-43 61 65v15H13z" fill="#485e9e" opacity=".8"/>
+ <path d="M79 48l43 29-43 29z" fill="#f3e9ff"/>
+ <path d="M19 160h157" stroke="#9caee8" stroke-width="4" stroke-linecap="round"/><path d="M19 160h90" stroke="#78e2d8" stroke-width="4" stroke-linecap="round"/>
+</g>
+<g fill="#cbd4ff" font-family="monospace" font-size="12" letter-spacing="2"><text x="28" y="33">FIG 04 / GENERATIVE VIDEO</text><text x="28" y="422">INPUT → GENERATION → VIDEO</text></g>
+</svg>

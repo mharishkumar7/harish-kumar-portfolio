@@ -1,0 +1,79 @@
+@media(prefers-reduced-motion:no-preference){
+  .hero-content{animation:hero-enter 1s cubic-bezier(.2,.7,.2,1) both}
+  .scroll-cue span{animation:cue 2s ease-in-out infinite}
+  .reveal-ready{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+  .reveal-ready.visible{opacity:1;transform:translateY(0)}
+  @keyframes hero-enter{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes cue{50%{transform:translateY(6px)}}
+  @supports(animation-timeline:scroll()){
+    .hero-image{animation:hero-drift linear both;animation-timeline:scroll(root);animation-range:0px 85vh}
+    .hero-content{animation:hero-exit linear both;animation-timeline:scroll(root);animation-range:0px 70vh}
+    @keyframes hero-drift{from{transform:scale(1.03)}to{transform:scale(1.28) translateY(5%)}}
+    @keyframes hero-exit{from{transform:translateY(0);opacity:1}to{transform:translateY(-65px) scale(.94);opacity:.35}}
+    .project-visual img{animation:project-depth linear both;animation-timeline:view();animation-range:entry 0% cover 55%}
+    .project-visual:after{animation:frame-light linear both;animation-timeline:view();animation-range:entry 0% cover 55%}
+    .section-title h2{animation:title-rise linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
+    .about-photo img,.award img,.gallery-item img{animation:photo-depth linear both;animation-timeline:view();animation-range:entry 0% cover 55%}
+    @keyframes project-depth{
+      from{transform:scale(1.22) rotate(-3deg);clip-path:inset(0 0 18% 0)}
+      to{transform:scale(1) rotate(0);clip-path:inset(0)}
+    }
+    @keyframes frame-light{from{box-shadow:inset 0 0 70px #dbb58155}to{box-shadow:inset 0 0 0 transparent}}
+    @keyframes title-rise{from{transform:translateY(35px) skewY(3deg);opacity:.55}to{transform:translateY(0) skewY(0);opacity:1}}
+    @keyframes photo-depth{from{transform:scale(1.08);filter:brightness(.75)}to{transform:scale(1);filter:brightness(1)}}
+  }
+}
+@media(prefers-reduced-motion:no-preference){
+  .reveal-ready{transition-delay:var(--reveal-delay,0ms)}
+  .site-header nav a{position:relative}
+  .site-header nav a:after{content:"";position:absolute;bottom:-5px;left:0;right:0;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .35s}
+  .site-header nav a:hover:after,.site-header nav a[aria-current]:after{transform:scaleX(1)}
+  .skill-symbol path{stroke-dasharray:1;stroke-dashoffset:0}
+  .skill:hover .skill-symbol path,.skill:focus-within .skill-symbol path{animation:trace-icon .7s ease both}
+  @keyframes trace-icon{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+  @media(hover:hover) and (pointer:fine){
+    .project-visual,.skill,.gallery-item{transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
+    .project-visual:hover{transform:perspective(1000px) rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg))}
+    .skill:hover,.gallery-item:hover{transform:perspective(1000px) rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg)) translateY(-4px)}
+    .project-visual:before,.skill:before,.gallery-item:before{
+      content:"";position:absolute;inset:0;pointer-events:none;opacity:0;
+      background:radial-gradient(circle at var(--pointer-x,50%) var(--pointer-y,50%),#f4d4a52b,transparent 48%);
+      transition:opacity .3s;z-index:1
+    }
+    .skill,.gallery-item{position:relative}
+    .project-visual:hover:before,.skill:hover:before,.gallery-item:hover:before{opacity:1}
+  }
+  @supports(animation-timeline:view()){
+    .metrics .metric{animation:metric-enter linear both;animation-timeline:view();animation-range:entry 0% cover 42%}
+    .timeline article{animation:timeline-enter linear both;animation-timeline:view();animation-range:entry 0% cover 38%}
+    .skill-symbol{animation:symbol-depth linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
+    @keyframes metric-enter{from{opacity:.4;transform:translateY(20px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+    @keyframes timeline-enter{from{opacity:.45;transform:translateX(-24px)}to{opacity:1;transform:translateX(0)}}
+    @keyframes symbol-depth{from{transform:rotate(-12deg) scale(.85)}to{transform:rotate(0) scale(1)}}
+  }
+}
+@media(prefers-reduced-motion:no-preference){
+  .skill-tabs button,.solid,.gallery-item,.skill,.distinction,.award{
+    transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s,border-color .3s;
+  }
+  .skill-tabs button,.solid{box-shadow:4px 5px 12px #080d09aa,inset 1px 1px 2px #ffffff20}
+  .skill-tabs button:active,.solid:active{box-shadow:inset 3px 3px 8px #080d0999;transform:translateY(1px)}
+  @media(hover:hover){
+    .skill:hover,.distinction:hover,.award:hover,.gallery-item:hover{transform:translateY(-5px);border-color:#dbb58177;box-shadow:0 12px 25px #070b0870,inset 0 1px #ffffff18}
+    .skill-tabs button:hover,.solid:hover{transform:translateY(-2px);box-shadow:5px 8px 16px #080d09aa,inset 1px 1px 2px #ffffff25}
+  }
+  @supports(animation-timeline:view()){
+    .thanks-lines path{stroke-dasharray:1;stroke-dashoffset:0;animation:draw-thanks linear both;animation-timeline:view();animation-range:entry 0% cover 55%}
+    .thanks-lines path:nth-child(2){animation-range:entry 5% cover 60%}
+    .thanks-lines path:nth-child(3){animation-range:entry 10% cover 65%}
+    .thanks-lines path:nth-child(4){animation-range:entry 15% cover 70%}
+    .thanks-lines path:nth-child(5){animation-range:entry 20% cover 75%}
+    @keyframes draw-thanks{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+  }
+}
+@media(prefers-reduced-motion:no-preference){
+  .project-visual img,.about-photo,.award,.gallery-item{transition:transform .55s cubic-bezier(.2,.7,.2,1),border-color .4s}
+  .project-card:hover .project-visual img{transform:scale(1.045)}
+  .award:hover,.about-photo:hover{transform:translateY(-5px)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}

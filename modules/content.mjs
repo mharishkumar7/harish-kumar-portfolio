@@ -1,0 +1,55 @@
+export const projects = [
+  {title:"Hot Metal Ladle Tracking",type:"SIH 2025 · Winner",tags:["UWB","LoRa","OCR","Real-time systems"],art:"ladle",description:"A real-time tracking system for steel manufacturing environments. The system combines UWB and LoRa communication with OCR-based station recognition and a local monitoring server to help teams track hot metal ladles.",detail:"Developed as part of the Smart India Hackathon team. The project focused on visibility and monitoring in an industrial setting."},
+  {title:"IoT Aquaculture System",type:"SDG 14 · Solvathon",tags:["IoT","Sensors","Dashboard"],art:"water",description:"An autonomous aquaculture concept with sensor feedback and a monitoring dashboard for real-time water quality tracking and control.",detail:"The project received second prize at Sairam SDG Solvathon 4.0. Its focus was reducing manual intervention through continuous monitoring."},
+  {title:"Portable Hemoglobin Monitor",type:"IEEE EPICS · Grant",tags:["PPG","Prototyping","Health technology"],art:"pulse",description:"A non-invasive hemoglobin estimation device using dual-wavelength photoplethysmography (PPG).",detail:"Led the team that secured approximately $3.5k in IEEE EPICS funding for development of the device."},
+  {title:"AI Video Ad Generator",type:"AI workflow",tags:["Gemini","ElevenLabs","FFmpeg"],art:"video",description:"An AI video generation pipeline that turns website content into video advertisements using browser automation, generative AI, voice synthesis and video processing.",detail:"The architecture brings together Playwright, Google Gemini, ElevenLabs and FFmpeg to coordinate the generation workflow."}
+];
+
+export const milestones = [
+  ["sih","Smart India Hackathon","Awards","2025","Joint winner at the Smart India Hackathon hardware edition for the Hot Metal Ladle Tracking System."],
+  ["singapore","Singapore–India Hackathon","Awards","2026","Selected as one of 60 participants representing India in the international hackathon."],
+  ["solvathon","Sairam SDG Solvathon","Awards","2025","Second prize for the Smart Aquaculture project under Sustainable Development Goal 14."],
+  ["cloud","Cloud Computing","Certifications","NPTEL · 91%","Elite certification, top 2%, IIT Kharagpur."],
+  ["iot","Introduction to IoT","Certifications","NPTEL · 90%","Elite certification, top 2%, IIT Kharagpur."],
+  ["python","The Joy of Computing using Python","Certifications","NPTEL · 85%","Elite certification, top 5%, IIT Madras."],
+  ["dsa","Data Structures using Python","Certifications","NPTEL · 76%","Programming, Data Structures and Algorithms using Python, elite certification, top 5%."],
+  ["design","Design Thinking – A Primer","Certifications","NPTEL · 75%","Elite certification with silver medal recognition."],
+  ["innovathon","Sairam SDG Innovathon","Awards","2026","First prize for an innovation under Sustainable Development Goal 14."],
+  ["recognitions","SIH recognition ceremony","Awards","2025","Recognition of the Smart India Hackathon winning team."],
+  ["xtreme","IEEE Xtreme 18.0","Awards","2024","Ranked first in the university in the IEEE Xtreme programming competition."],
+  ["coding-stage","SaiComFest","Awards","Coding & innovation","Recognition at the national-level technical festival."],
+  ["coding-award","Coding competition","Awards","Inter-college","Recognition for competitive programming."],
+  ["mentoring","Peer mentoring","Community","SOAR program","Mentored students in C and Python fundamentals. The résumé records 240+ peers mentored."],
+  ["speaking","Technical presentations","Community","Public speaking","Presenting ideas at a technical event."],
+  ["collaboration","Project presentations","Community","Collaboration","Discussing a project with peers and evaluators."],
+  ["nss","NSS volunteering","Community","2025","Participated in a five-day village development camp, including a medical camp and tree planting."],
+  ["scout","Scout advocate recognition","Community","Global Development Village","Represented SDG 8, Decent Work and Economic Growth, at the Global Development Village."]
+];
+export const distinctions = [
+  ["Yukthi Finalist","Innovation","Selected as a finalist in Yukthi."],
+  ["CIT College Coding Competition","Competition","First place among 500+ participants, solving all problems using a new programming language."],
+  ["New Prince College Coding Event","Competition","First prize in an inter-college coding competition with 100+ participants."],
+  ["C-Thon","Competition","Winner and Top Coder among hundreds of participants."],
+  ["Cybersecurity CTF","Competition","Placed in the top three."],
+  ["SaiComFest Innovation","Innovation","First place for an innovative idea supporting fish farmers."],
+  ["BIS Technical Events","Competition","Winner in four technical events across multiple semesters."],
+  ["Convergence Innovation","Innovation","First place for an idea on efficient energy storage from solar panels."],
+  ["Mock Committee Technical Meeting","Competition","First prize for developing an innovative product selling strategy."],
+  ["Saveetha Engineering College Debate","Communication","Received Best Speaker recognition and a medal."],
+  ["Radio Jockey Speaking Competition","Communication","Ranked first among 60+ participants."],
+  ["Mime Competition","Communication","Reached the final round with a performance highlighting equality in society."],
+  ["BIS Republic Day Quiz","Competition","Received a consolation prize from the Bureau of Indian Standards."],
+  ["HackWithInfy","Competition","Cleared all rounds of the Infosys competition."],
+  ["PGPA Department Ranking","Academics","Ranked second in the CSE department leaderboard with a PGPA of 7.62."],
+  ["SkillRack","Academics","Placed in the department’s top five."],
+  ["IEEE Xtreme University Rank 1","Competition","Ranked first in the university in the global programming competition."],
+  ["Incubation Centre Contribution","Leadership","Contributed to the Sairam Incubation Centre tech team by designing an application and its architecture."],
+  ["IEEE Day 2025","Leadership","Organized a chatbot development competition."],
+  ["IEEE Membership Drive","Leadership","Supported the membership drive for first-year students."],
+  ["Skill Development Club","Leadership","Served as a Magic Member and contributed to student skill development."],
+  ["IEEE Society Memberships","Leadership","Contributed as a member of IEEE EPS, SSCS and the ITS membership drive team."],
+  ["Mega Blood Donation Camp","Community","Supported the 27th Mega Blood Donation Camp as part of the Scouts and Guides announcement team."],
+  ["Nipun Camp","Community","Completed Nipun Camp under Bharath Scouts and Guides."],
+  ["College Volleyball","Sports","Represented the department during college sports day."],
+  ["AI/ML Internship Recognition","Experience","Ranked first in project completion during the four-week Bigbucks internship."]
+];

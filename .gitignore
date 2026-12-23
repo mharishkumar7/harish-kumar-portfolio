@@ -1,0 +1,10 @@
+preview-check/
+*.zip
+__pycache__/
+node_modules/
+rendered-sections.json
+app.js
+style.css
+split_content.py
+create_resume.py
+test.js

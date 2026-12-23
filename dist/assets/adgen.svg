@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#171d34"/><stop offset=".55" stop-color="#302344"/><stop offset="1" stop-color="#542d46"/></linearGradient>
+ <linearGradient id="scene" x2="1" y2="1"><stop stop-color="#f4a77e"/><stop offset=".5" stop-color="#c667aa"/><stop offset="1" stop-color="#6757bb"/></linearGradient>
+ <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#42405f"/><stop offset="1" stop-color="#25233b"/></linearGradient>
+ <pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse"><path d="M27 0H0V27" fill="none" stroke="#e6b6ec" stroke-opacity=".13"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<path d="M0 0h800v450H0z" fill="url(#bg)"/><path d="M0 0h800v450H0z" fill="url(#grid)"/>
+<ellipse cx="410" cy="365" rx="282" ry="24" fill="#120e25" opacity=".7" filter="url(#blur)"/>
+<g transform="translate(124 78) rotate(-4 260 145)">
+ <rect x="5" y="10" width="526" height="285" rx="17" fill="#1c182d"/>
+ <rect width="526" height="285" rx="17" fill="url(#panel)" stroke="#a999c7" stroke-width="2"/>
+ <path d="M0 35h526" stroke="#8e82b0"/>
+ <g fill="#e7a1b8"><circle cx="18" cy="18" r="4"/><circle cx="32" cy="18" r="4"/><circle cx="46" cy="18" r="4"/></g>
+ <text x="225" y="23" font-family="monospace" font-size="12" fill="#d8c8eb">ADGEN STUDIO</text>
+ <rect x="16" y="48" width="335" height="164" rx="9" fill="url(#scene)"/>
+ <path d="M16 172l80-63 68 53 65-74 122 94v30H16z" fill="#7558ad" opacity=".85"/>
+ <circle cx="273" cy="87" r="19" fill="#ffd7ad" opacity=".85"/>
+ <path d="M143 104l40 27-40 27z" fill="#fff2e5" opacity=".93"/>
+ <rect x="365" y="48" width="145" height="164" rx="8" fill="#302b46"/>
+ <g fill="#f4a77e"><circle cx="382" cy="70" r="8"/></g><circle cx="405" cy="70" r="8" fill="#c667aa"/><circle cx="428" cy="70" r="8" fill="#6757bb"/>
+ <path d="M378 94h115m-115 15h90m-90 15h105m-105 15h72" stroke="#b9a7d8" stroke-width="4" stroke-linecap="round"/>
+ <g fill="#8d72c3"><rect x="16" y="226" width="130" height="18" rx="4"/><rect x="152" y="226" width="102" height="18" rx="4" fill="#c667aa"/><rect x="260" y="226" width="90" height="18" rx="4" fill="#f4a77e"/></g>
+ <path d="M16 263h333m-330 0 6-5m-6 5 6 5" stroke="#75c9c5" stroke-width="3"/>
+ <path d="M124 219v53" stroke="#ffe5c6" stroke-width="2"/>
+ <rect x="372" y="226" width="128" height="36" rx="7" fill="#b879b2"/>
+ <text x="390" y="249" font-family="monospace" font-size="12" fill="#211b35">EXPORT 720P</text>
+</g>
+<g fill="#e3c6df" font-family="monospace" font-size="12" letter-spacing="2"><text x="28" y="32">ADGEN / MOTION WORKSPACE</text><text x="28" y="422">SCENE EDITOR · 720P</text></g>
+</svg>

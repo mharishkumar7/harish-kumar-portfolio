@@ -16,7 +16,7 @@ const skills=[
 const metrics=[["SIH ’25","Hackathon winner"],["Singapore–India","Hackathon finalist"],["$3.5k","IEEE EPICS funding"],["240+","Peers mentored"],["8.83","CGPA / 10"]];
 const tags=items=>`<div class="tags">${items.map(x=>`<span>${x}</span>`).join("")}</div>`;
 const image=id=>`assets/${id}.webp`;
-const projectImages=["assets/warehouse.svg","assets/sih.webp","assets/solvathon.webp","assets/hemoglobin.svg","assets/video-generator.svg"];
+const projectImages=["assets/adgen.svg","assets/warehouse.svg","assets/sih.webp","assets/solvathon.webp","assets/hemoglobin.svg","assets/video-generator.svg"];
 const skillSymbols=[
   "M20 18 7 32l13 14M44 18l13 14-13 14M37 10 27 54",
   "M8 14h48v36H8zM8 23h48M15 18h2m5 0h2",

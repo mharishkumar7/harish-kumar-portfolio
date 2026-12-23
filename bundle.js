@@ -1,4 +1,5 @@
 const projects = [
+  {title:"AdGen Studio — Motion Video Creator",type:"Browser-based video creation",tags:["Motion templates","Scene editing","Video export"],art:"adgen",url:"https://mharishkumar7.github.io/adgen-studio/",description:"A browser-based video creation platform that transforms personal profiles and product descriptions into animated promotional videos. It supports customizable motion templates, vibrant color palettes, photo uploads, editable scenes, background music and 720p video export.",detail:"Explore AdGen Studio to customize scenes and create promotional videos in the browser."},
   {title:"Stackwise · Warehouse Lab",type:"Reinforcement learning · Simulation",tags:["Reinforcement learning","Optimization","Simulation"],art:"warehouse",url:"https://mharishkumar7.github.io/stackwise-warehouse-lab/",description:"An interactive warehouse optimization simulator exploring reinforcement learning concepts and intelligent product placement. It evaluates placement decisions using warehouse compactness, product adjacency, safety constraints and storage efficiency.",detail:"Explore the simulator to see how placement choices affect the warehouse across competing optimization criteria."},
   {title:"Hot Metal Ladle Tracking",type:"SIH 2025 · Winner",tags:["UWB","LoRa","OCR","Real-time systems"],art:"ladle",description:"A real-time tracking system for steel manufacturing environments. The system combines UWB and LoRa communication with OCR-based station recognition and a local monitoring server to help teams track hot metal ladles.",detail:"Developed as part of the Smart India Hackathon team. The project focused on visibility and monitoring in an industrial setting."},
   {title:"IoT Aquaculture System",type:"SDG 14 · Solvathon",tags:["IoT","Sensors","Dashboard"],art:"water",description:"An autonomous aquaculture concept with sensor feedback and a monitoring dashboard for real-time water quality tracking and control.",detail:"The project received second prize at Sairam SDG Solvathon 4.0. Its focus was reducing manual intervention through continuous monitoring."},
@@ -73,7 +74,7 @@ const skills=[
 const metrics=[["SIH ’25","Hackathon winner"],["Singapore–India","Hackathon finalist"],["$3.5k","IEEE EPICS funding"],["240+","Peers mentored"],["8.83","CGPA / 10"]];
 const tags=items=>`<div class="tags">${items.map(x=>`<span>${x}</span>`).join("")}</div>`;
 const image=id=>`assets/${id}.webp`;
-const projectImages=["assets/warehouse.svg","assets/sih.webp","assets/solvathon.webp","assets/hemoglobin.svg","assets/video-generator.svg"];
+const projectImages=["assets/adgen.svg","assets/warehouse.svg","assets/sih.webp","assets/solvathon.webp","assets/hemoglobin.svg","assets/video-generator.svg"];
 const skillSymbols=[
   "M20 18 7 32l13 14M44 18l13 14-13 14M37 10 27 54",
   "M8 14h48v36H8zM8 23h48M15 18h2m5 0h2",

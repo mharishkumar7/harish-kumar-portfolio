@@ -1,4 +1,5 @@
 const projects = [
+  {title:"Stackwise · Warehouse Lab",type:"Reinforcement learning · Simulation",tags:["Reinforcement learning","Optimization","Simulation"],art:"warehouse",url:"https://mharishkumar7.github.io/stackwise-warehouse-lab/",description:"An interactive warehouse optimization simulator exploring reinforcement learning concepts and intelligent product placement. It evaluates placement decisions using warehouse compactness, product adjacency, safety constraints and storage efficiency.",detail:"Explore the simulator to see how placement choices affect the warehouse across competing optimization criteria."},
   {title:"Hot Metal Ladle Tracking",type:"SIH 2025 · Winner",tags:["UWB","LoRa","OCR","Real-time systems"],art:"ladle",description:"A real-time tracking system for steel manufacturing environments. The system combines UWB and LoRa communication with OCR-based station recognition and a local monitoring server to help teams track hot metal ladles.",detail:"Developed as part of the Smart India Hackathon team. The project focused on visibility and monitoring in an industrial setting."},
   {title:"IoT Aquaculture System",type:"SDG 14 · Solvathon",tags:["IoT","Sensors","Dashboard"],art:"water",description:"An autonomous aquaculture concept with sensor feedback and a monitoring dashboard for real-time water quality tracking and control.",detail:"The project received second prize at Sairam SDG Solvathon 4.0. Its focus was reducing manual intervention through continuous monitoring."},
   {title:"Portable Hemoglobin Monitor",type:"IEEE EPICS · Grant",tags:["PPG","Prototyping","Health technology"],art:"pulse",description:"A non-invasive hemoglobin estimation device using dual-wavelength photoplethysmography (PPG).",detail:"Led the team that secured approximately $3.5k in IEEE EPICS funding for development of the device."},
@@ -72,7 +73,7 @@ const skills=[
 const metrics=[["SIH ’25","Hackathon winner"],["Singapore–India","Hackathon finalist"],["$3.5k","IEEE EPICS funding"],["240+","Peers mentored"],["8.83","CGPA / 10"]];
 const tags=items=>`<div class="tags">${items.map(x=>`<span>${x}</span>`).join("")}</div>`;
 const image=id=>`assets/${id}.webp`;
-const projectImages=["assets/sih.webp","assets/solvathon.webp","assets/hemoglobin.svg","assets/video-generator.svg"];
+const projectImages=["assets/warehouse.svg","assets/sih.webp","assets/solvathon.webp","assets/hemoglobin.svg","assets/video-generator.svg"];
 const skillSymbols=[
   "M20 18 7 32l13 14M44 18l13 14-13 14M37 10 27 54",
   "M8 14h48v36H8zM8 23h48M15 18h2m5 0h2",
@@ -86,9 +87,10 @@ function render(){
   $("metrics").innerHTML=metrics.map(([v,l])=>`<div class="metric"><strong>${v}</strong><span>${l}</span></div>`).join("");
   $("timeline").innerHTML=experience.map(([date,title,org,desc])=>`<article data-reveal><time>${date}</time><div><h3>${title}</h3><div class="card-label">${org}</div><p>${desc}</p></div></article>`).join("");
   $("project-list").innerHTML=projects.map((p,i)=>`<article class="project-card" data-reveal><div class="card-label">PROJECT / 0${i+1} · ${p.type}</div>
-    <div class="project-visual"><img class="project-image" src="${projectImages[i]}" alt="${i<2?"Event documentation for ":"Concept illustration of "}${p.title}" loading="lazy"><span class="visual-index" aria-hidden="true">0${i+1} / 04</span></div>
+    <div class="project-visual"><img class="project-image" src="${projectImages[i]}" alt="Project illustration or documentation for ${p.title}" loading="lazy"><span class="visual-index" aria-hidden="true">0${i+1} / 0${projects.length}</span></div>
     <h3>${p.title}</h3><p>${p.description}</p>${tags(p.tags)}
-    <details class="project-notes"><summary>Explore project notes</summary><p>${p.detail}</p></details></article>`).join("");
+    <details class="project-notes"><summary>Explore project notes</summary><p>${p.detail}</p></details>
+    ${p.url?`<a class="line-link project-live" href="${p.url}" target="_blank" rel="noopener noreferrer">Launch simulator ↗</a>`:""}</article>`).join("");
   $("awards").innerHTML=milestones.slice(0,3).map(([id,title,category,date,desc])=>`<article class="award" data-reveal><img src="${image(id)}" alt="" loading="lazy"><div class="award-body"><div class="card-label">${date}</div><h3>${title}</h3><p>${desc}</p></div></article>`).join("");
   $("skill-list").innerHTML=skills.map(([name,items],i)=>`<article class="skill" data-skill="${i===skills.length-1?"ai":"general"}" data-reveal>${symbol(i)}<h3>${name}</h3>${tags(items)}</article>`).join("");
   let expanded=false, galleryExpanded=false;
